@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riamoclean.pages.dev/sitemap.xml
