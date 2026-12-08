@@ -34,5 +34,6 @@ RIAMO CLEAN - SITE (riamoclean.pages.dev)
    - Pas d'erreur dans Search Console > Indexation des pages
 
 7) À PERSONNALISER
+   - LOGOS : remplace logo-riamoclean.png et logo-riamobot.png par tes vrais logos (carrés, 512x512), même nom de fichier.
    - Page À propos : ajoute ton histoire en 2-3 phrases.
    - Image de partage (og:image) : ajoute un PNG 1200x630 et la ligne meta correspondante.
